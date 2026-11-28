@@ -2012,11 +2012,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/mohamedwade/Documents/MASTER_GLSI/semestre3/DotNet/POOAspEntity/PizzaStore/PizzaStore.csproj",
+      "projectUniqueName": "/Users/mohamedwade/Documents/MASTER_GLSI/semestre3/DotNet/POOAspEntityBIG/POOAspEntity/PizzaStore/PizzaStore.csproj",
       "projectName": "PizzaStore",
-      "projectPath": "/Users/mohamedwade/Documents/MASTER_GLSI/semestre3/DotNet/POOAspEntity/PizzaStore/PizzaStore.csproj",
+      "projectPath": "/Users/mohamedwade/Documents/MASTER_GLSI/semestre3/DotNet/POOAspEntityBIG/POOAspEntity/PizzaStore/PizzaStore.csproj",
       "packagesPath": "/Users/mohamedwade/.nuget/packages/",
-      "outputPath": "/Users/mohamedwade/Documents/MASTER_GLSI/semestre3/DotNet/POOAspEntity/PizzaStore/obj/",
+      "outputPath": "/Users/mohamedwade/Documents/MASTER_GLSI/semestre3/DotNet/POOAspEntityBIG/POOAspEntity/PizzaStore/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/mohamedwade/.nuget/NuGet/NuGet.Config"

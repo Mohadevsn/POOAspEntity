@@ -1,0 +1,11 @@
+<Shell
+    x:Class="Phoneword.AppShell"
+    xmlns:local="clr-namespace:Phoneword"
+    Title="Phoneword">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>
