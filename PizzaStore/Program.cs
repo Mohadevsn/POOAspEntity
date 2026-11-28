@@ -16,6 +16,12 @@ builder.Services.AddSwaggerGen(c =>
 
 var app = builder.Build();
 
+// Create/upgrade Pizzas.db from the migrations so a fresh clone runs without `dotnet ef`.
+using (var scope = app.Services.CreateScope())
+{
+    scope.ServiceProvider.GetRequiredService<PizzaDb>().Database.Migrate();
+}
+
 if (app.Environment.IsDevelopment())
 {
    app.UseSwagger();

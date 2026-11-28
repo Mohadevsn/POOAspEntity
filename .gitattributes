@@ -1,0 +1,9 @@
+# Normalize line endings; Windows checkouts get CRLF, repo stores LF
+* text=auto
+*.sln  text eol=crlf
+*.cmd  text eol=crlf
+*.bat  text eol=crlf
+*.png  binary
+*.jpg  binary
+*.ttf  binary
+*.db   binary
